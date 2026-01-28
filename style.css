@@ -1,0 +1,21 @@
+h1{font-family: cursive}
+h2{font-family: cursive; font-weight: lighter}
+.main-box1{
+	background: lightpink ;
+	padding: 30px;
+	border: dashed; color: purple;
+	margin: 30px;
+	position: right;
+	display: inline-block;
+	float: right;
+	top: 20px, 20px, 20px, 20px;
+	width: 200px;
+}
+h3{font-family:cursive; color: hotpink;}
+h4{font-family: cursive; color: rgb(67, 127, 212);}
+h5{font-family: cursive; color: rgb(218, 197, 114);}
+h6{font-family: cursive; color: coral;}
+p{font-family: cursive; text-align: left; line-height: 0%; letter-spacing: 0cqb;}
+ul{font-family: cursive}
+li{font-family: cusive}
+a{font-family: cursive; font-size: 30px; color: coral; text-transform: lowercase;}
