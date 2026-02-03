@@ -19,3 +19,24 @@ p{font-family: cursive; text-align: left; line-height: 0%; letter-spacing: 0cqb;
 ul{font-family: cursive}
 li{font-family: cusive}
 a{font-family: cursive; font-size: 30px; color: coral; text-transform: lowercase;}
+
+.image-row {
+  display: flex;
+  gap: 20px;
+}
+
+.image-row img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+}
+
+.image-border {
+  border: 15px solid #FFB6C1;
+  padding: 16px;
+}
+
+.image-row {
+  display: flex;
+  gap: 16px;
+}
